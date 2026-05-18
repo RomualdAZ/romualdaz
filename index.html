@@ -1,0 +1,2123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f5f1ea" />
+
+  <title>Romuald Azantchessou — Ingénieur pédagogique multimédia · Montpellier</title>
+  <meta name="description" content="Portfolio de Romuald Azantchessou, ingénieur pédagogique multimédia. Conception de dispositifs apprenants inclusifs, e-learning, AFEST, scénarisation pédagogique. Montpellier, France." />
+  <meta name="author" content="Romuald Azantchessou" />
+  <meta name="keywords" content="ingénieur pédagogique, e-learning, AFEST, Moodle, H5P, Genially, scénarisation pédagogique, pédagogie inclusive, Montpellier, ACEF, sciences de l'éducation" />
+  <link rel="canonical" href="https://romuald-azantchessou.fr/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:title" content="Romuald Azantchessou — Ingénieur pédagogique multimédia" />
+  <meta property="og:description" content="Portfolio · Conception de dispositifs apprenants inclusifs, e-learning, AFEST. Master ACEF — Université Paul Valéry, Montpellier." />
+  <meta property="og:image" content="photo2.jpeg" />
+  <meta property="og:image:alt" content="Portrait professionnel de Romuald Azantchessou" />
+  <meta property="profile:first_name" content="Romuald" />
+  <meta property="profile:last_name" content="Azantchessou" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Romuald Azantchessou — Ingénieur pédagogique multimédia" />
+  <meta name="twitter:description" content="Portfolio · Conception de dispositifs apprenants inclusifs, e-learning, AFEST." />
+  <meta name="twitter:image" content="photo2.jpeg" />
+
+  <!-- JSON-LD : Person -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Romuald Azantchessou",
+    "jobTitle": "Ingénieur pédagogique multimédia",
+    "description": "Étudiant en Master Sciences de l'éducation et de la formation, parcours ACEF, à l'Université Paul Valéry de Montpellier. Spécialiste en conception de dispositifs apprenants inclusifs, e-learning et AFEST.",
+    "email": "mailto:romualdazantchessou@yahoo.com",
+    "telephone": "+33753308811",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Montpellier",
+      "addressRegion": "Occitanie",
+      "addressCountry": "FR"
+    },
+    "alumniOf": [
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "Université Paul Valéry, Montpellier"
+      },
+      {
+        "@type": "CollegeOrUniversity",
+        "name": "École Normale Supérieure de Porto-Novo, Bénin"
+      }
+    ],
+    "knowsAbout": [
+      "Ingénierie pédagogique",
+      "E-learning",
+      "AFEST",
+      "Moodle",
+      "Pédagogie inclusive",
+      "Scénarisation pédagogique"
+    ],
+    "sameAs": [
+      "https://www.linkedin.com/in/romuald-azantchessou-973130383"
+    ]
+  }
+  </script>
+
+  <!-- Favicon inline SVG -->
+  <link rel="icon" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%230d0d0d'/><text x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-style='italic' font-size='38' fill='%23b08d6a'>R</text></svg>" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Preload hero photo -->
+  <link rel="preload" as="image" href="photo2.jpeg" fetchpriority="high" />
+
+  <style>
+    /* ═════════════════════ Tokens ═════════════════════ */
+    :root {
+      --ink:        #0e0e0d;
+      --ink-soft:   #2a2826;
+      --paper:      #f5f1ea;
+      --paper-2:    #ebe6dc;
+      --paper-3:    #e2ddd1;
+      --mute:       #8a847a;
+      --mute-soft:  #b8b3a8;
+      --accent:     #a67450;
+      --accent-2:   #c89878;
+      --line:       #d8d2c4;
+
+      --serif:      'Cormorant Garamond', 'Times New Roman', Georgia, serif;
+      --sans:       'DM Sans', system-ui, -apple-system, sans-serif;
+
+      --nav-h:      76px;
+      --ease:       cubic-bezier(0.22, 0.61, 0.36, 1);
+      --ease-soft:  cubic-bezier(0.45, 0.05, 0.55, 0.95);
+
+      --gutter:     clamp(1.5rem, 5vw, 6rem);
+      --max:        1320px;
+    }
+
+    /* ═════════════════════ Base ═══════════════════════ */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; -webkit-text-size-adjust: 100%; }
+    body {
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-weight: 300;
+      line-height: 1.7;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+    img, svg { display: block; max-width: 100%; }
+    img { object-fit: cover; }
+    a { color: inherit; text-decoration: none; }
+    ul { list-style: none; }
+    button { font-family: inherit; cursor: pointer; background: none; border: none; color: inherit; }
+    input, textarea { font-family: inherit; font-size: inherit; color: inherit; }
+
+    ::selection { background: var(--accent); color: var(--paper); }
+
+    /* Focus states (a11y) */
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+      border-radius: 2px;
+    }
+
+    /* Skip link */
+    .skip-link {
+      position: absolute; top: -100px; left: 1rem;
+      background: var(--ink); color: var(--paper);
+      padding: .75rem 1.25rem; z-index: 10000;
+      font-size: .85rem; letter-spacing: .08em;
+      transition: top .2s var(--ease);
+    }
+    .skip-link:focus { top: 1rem; }
+
+    /* Reduced motion */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.001ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.001ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+
+    /* ═════════════════════ Container ══════════════════ */
+    .wrap {
+      width: 100%; max-width: var(--max);
+      margin: 0 auto; padding: 0 var(--gutter);
+    }
+
+    /* ═════════════════════ Navbar ═════════════════════ */
+    #navbar {
+      position: fixed; top: 0; left: 0; right: 0;
+      height: var(--nav-h);
+      display: flex; align-items: center;
+      background: rgba(245, 241, 234, 0.78);
+      backdrop-filter: blur(18px) saturate(1.2);
+      -webkit-backdrop-filter: blur(18px) saturate(1.2);
+      border-bottom: 1px solid transparent;
+      z-index: 1000;
+      transition: background .3s var(--ease), border-color .3s var(--ease), box-shadow .3s var(--ease);
+    }
+    #navbar.scrolled {
+      background: rgba(245, 241, 234, 0.94);
+      border-bottom-color: var(--line);
+      box-shadow: 0 4px 30px rgba(14, 14, 13, 0.04);
+    }
+    #navbar .wrap {
+      display: flex; align-items: center; justify-content: space-between;
+    }
+
+    .nav-logo {
+      font-family: var(--serif);
+      font-size: 1.5rem; font-weight: 500;
+      letter-spacing: .01em;
+      display: inline-flex; align-items: baseline; gap: .15rem;
+    }
+    .nav-logo em {
+      color: var(--accent); font-style: italic; font-weight: 400;
+    }
+
+    .nav-links {
+      display: flex; gap: 2.6rem; align-items: center;
+    }
+    .nav-links a {
+      font-size: .78rem; letter-spacing: .14em; text-transform: uppercase;
+      font-weight: 400; color: var(--ink-soft);
+      position: relative; padding: .25rem 0;
+      transition: color .3s;
+    }
+    .nav-links a .num {
+      color: var(--accent); margin-right: .35rem;
+      font-family: var(--serif); font-style: italic;
+      font-size: .9rem;
+    }
+    .nav-links a::after {
+      content: ''; position: absolute; left: 0; right: 0; bottom: -2px;
+      height: 1px; background: var(--accent);
+      transform: scaleX(0); transform-origin: right;
+      transition: transform .4s var(--ease);
+    }
+    .nav-links a:hover { color: var(--ink); }
+    .nav-links a:hover::after { transform: scaleX(1); transform-origin: left; }
+
+    .hamburger {
+      display: none; flex-direction: column; gap: 5px;
+      padding: 8px; position: relative; z-index: 1100;
+    }
+    .hamburger span {
+      display: block; width: 24px; height: 1.5px;
+      background: var(--ink); transition: transform .35s var(--ease), opacity .25s;
+    }
+    .hamburger.open span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
+    .hamburger.open span:nth-child(2) { opacity: 0; }
+    .hamburger.open span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
+
+    .mobile-menu {
+      position: fixed; top: 0; right: 0; bottom: 0; left: 0;
+      background: var(--paper);
+      display: flex; flex-direction: column;
+      align-items: flex-start; justify-content: center;
+      gap: 1.5rem; padding: 6rem var(--gutter) 2rem;
+      z-index: 1050;
+      transform: translateX(100%);
+      transition: transform .5s var(--ease);
+    }
+    .mobile-menu.open { transform: translateX(0); }
+    .mobile-menu a {
+      font-family: var(--serif);
+      font-size: 2.4rem; font-weight: 300;
+      line-height: 1.2;
+    }
+    .mobile-menu a .num {
+      color: var(--accent); font-style: italic;
+      font-size: 1.2rem; margin-right: .8rem; vertical-align: super;
+    }
+
+    /* ═════════════════════ Hero ═══════════════════════ */
+    #hero {
+      position: relative; min-height: min(820px, 92vh);
+      padding-top: calc(var(--nav-h) + 1.5rem);
+      padding-bottom: 2rem;
+      display: flex; align-items: center;
+      overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute; inset: 0; pointer-events: none;
+      background:
+        radial-gradient(ellipse 60% 50% at 85% 30%, rgba(166, 116, 80, 0.10), transparent 70%),
+        radial-gradient(ellipse 40% 50% at 10% 90%, rgba(166, 116, 80, 0.06), transparent 60%);
+    }
+    #hero-canvas {
+      position: absolute; inset: 0; width: 100%; height: 100%;
+      pointer-events: none; opacity: .55;
+    }
+
+    .hero-grid {
+      position: relative; z-index: 2;
+      display: grid; grid-template-columns: 1.15fr .85fr;
+      gap: clamp(2rem, 5vw, 6rem); align-items: center;
+      width: 100%;
+    }
+    .hero-text { max-width: 640px; }
+
+    .hero-eyebrow {
+      display: inline-flex; align-items: center; gap: .8rem;
+      font-size: .72rem; letter-spacing: .22em; text-transform: uppercase;
+      color: var(--ink-soft); margin-bottom: 1.2rem;
+      opacity: 0; transform: translateY(10px);
+      animation: fadeUp .8s var(--ease) .15s forwards;
+    }
+    .hero-eyebrow::before {
+      content: ''; width: 32px; height: 1px; background: var(--accent);
+    }
+
+    .hero-title {
+      font-family: var(--serif);
+      font-size: clamp(2.8rem, 6.2vw, 5.4rem);
+      font-weight: 300; line-height: .98;
+      letter-spacing: -.015em;
+      margin-bottom: 1.2rem;
+    }
+    .hero-title .line {
+      display: block; overflow: hidden;
+    }
+    .hero-title .line > span {
+      display: inline-block;
+      opacity: 0; transform: translateY(105%);
+      animation: revealUp 1.1s var(--ease) forwards;
+    }
+    .hero-title .line:nth-child(1) > span { animation-delay: .25s; }
+    .hero-title .line:nth-child(2) > span { animation-delay: .4s; }
+    .hero-title em {
+      font-style: italic; color: var(--accent);
+      font-weight: 400;
+    }
+
+    .hero-role {
+      font-size: 1.05rem; font-weight: 400;
+      color: var(--ink); margin-bottom: .8rem;
+      opacity: 0; transform: translateY(8px);
+      animation: fadeUp .9s var(--ease) .7s forwards;
+    }
+    .hero-role::before {
+      content: ''; display: inline-block;
+      width: 8px; height: 8px; border-radius: 50%;
+      background: var(--accent); margin-right: .8rem;
+      vertical-align: middle;
+      box-shadow: 0 0 0 0 rgba(166, 116, 80, 0.5);
+      animation: pulse 2.4s ease-in-out infinite .9s;
+    }
+    .hero-desc {
+      font-size: 1rem; color: var(--ink-soft);
+      max-width: 480px; line-height: 1.75;
+      margin-bottom: 1.8rem;
+      opacity: 0; transform: translateY(8px);
+      animation: fadeUp .9s var(--ease) .85s forwards;
+    }
+
+    .hero-cta-row {
+      display: flex; flex-wrap: wrap; gap: 1rem; align-items: center;
+      opacity: 0; transform: translateY(8px);
+      animation: fadeUp .9s var(--ease) 1s forwards;
+    }
+    .btn {
+      display: inline-flex; align-items: center; gap: .8rem;
+      font-size: .78rem; letter-spacing: .16em; text-transform: uppercase;
+      padding: 1rem 1.8rem;
+      position: relative; overflow: hidden;
+      transition: color .4s var(--ease), transform .3s var(--ease);
+      cursor: pointer;
+    }
+    .btn-primary { color: var(--paper); background: var(--ink); }
+    .btn-primary::after {
+      content: ''; position: absolute; inset: 0;
+      background: var(--accent);
+      transform: translateY(101%);
+      transition: transform .5s var(--ease);
+      z-index: 0;
+    }
+    .btn-primary:hover::after { transform: translateY(0); }
+    .btn-primary > * { position: relative; z-index: 1; }
+
+    .btn-ghost {
+      color: var(--ink); border: 1px solid var(--ink);
+    }
+    .btn-ghost::after {
+      content: ''; position: absolute; inset: 0;
+      background: var(--ink);
+      transform: scaleX(0); transform-origin: right;
+      transition: transform .45s var(--ease);
+      z-index: 0;
+    }
+    .btn-ghost:hover { color: var(--paper); }
+    .btn-ghost:hover::after { transform: scaleX(1); transform-origin: left; }
+    .btn-ghost > * { position: relative; z-index: 1; }
+
+    /* Hero photo */
+    .hero-photo {
+      position: relative;
+      aspect-ratio: 4 / 5;
+      width: 100%; max-width: 400px;
+      margin-left: auto;
+      opacity: 0; transform: translateY(20px) scale(.98);
+      animation: fadeUp 1.2s var(--ease) .5s forwards;
+    }
+    .hero-photo img {
+      width: 100%; height: 100%;
+      filter: grayscale(0.15) contrast(1.02);
+      transition: filter .6s var(--ease);
+    }
+    .hero-photo:hover img { filter: grayscale(0) contrast(1); }
+    .hero-photo::before {
+      content: ''; position: absolute;
+      top: 18px; left: 18px; right: -14px; bottom: -14px;
+      border: 1px solid var(--accent);
+      pointer-events: none;
+      z-index: -1;
+    }
+    .hero-photo-meta {
+      position: absolute; left: 1.2rem; right: 1.2rem; bottom: 1.2rem;
+      padding: .85rem 1rem;
+      background: rgba(245, 241, 234, 0.92);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      font-size: .68rem; letter-spacing: .16em; text-transform: uppercase;
+      color: var(--mute);
+      display: flex; flex-direction: column; gap: .15rem;
+    }
+    .hero-photo-meta strong {
+      color: var(--ink); font-weight: 500;
+      font-family: var(--serif); font-style: italic;
+      font-size: 1.05rem; letter-spacing: 0; text-transform: none;
+      line-height: 1.1;
+    }
+    .hero-photo-tag {
+      position: absolute; top: 1.5rem; right: 1.5rem;
+      background: rgba(245, 241, 234, 0.92);
+      backdrop-filter: blur(8px);
+      padding: .55rem .9rem;
+      font-size: .68rem; letter-spacing: .16em; text-transform: uppercase;
+      color: var(--ink); display: flex; align-items: center; gap: .5rem;
+    }
+    .hero-photo-tag::before {
+      content: ''; width: 6px; height: 6px; border-radius: 50%;
+      background: #4ca055; box-shadow: 0 0 0 0 rgba(76, 160, 85, 0.5);
+      animation: pulse-green 2.4s ease-in-out infinite;
+    }
+
+    .hero-foot {
+      position: absolute; left: var(--gutter); right: var(--gutter); bottom: 1rem;
+      display: flex; justify-content: space-between; align-items: flex-end;
+      gap: 2rem;
+      font-size: .7rem; letter-spacing: .16em; text-transform: uppercase;
+      color: var(--mute);
+      opacity: 0;
+      animation: fadeUp 1s var(--ease) 1.4s forwards;
+    }
+    .hero-foot .scroll {
+      display: inline-flex; align-items: center; gap: .8rem;
+    }
+    .scroll-line {
+      width: 40px; height: 1px; background: var(--mute-soft);
+      position: relative; overflow: hidden;
+    }
+    .scroll-line::after {
+      content: ''; position: absolute; left: -100%; top: 0;
+      width: 100%; height: 100%; background: var(--accent);
+      animation: scrollLine 2.4s ease-in-out 1.8s infinite;
+    }
+
+    /* ═════════════════════ Marquee ════════════════════ */
+    .marquee {
+      position: relative;
+      background: var(--ink); color: var(--paper);
+      padding: 1rem 0; overflow: hidden;
+      border-top: 1px solid #2a2826; border-bottom: 1px solid #2a2826;
+    }
+    .marquee-track {
+      display: flex; gap: 3rem;
+      width: max-content;
+      animation: marquee 38s linear infinite;
+    }
+    .marquee:hover .marquee-track { animation-play-state: paused; }
+    .marquee-item {
+      font-family: var(--serif); font-size: 1.2rem; font-weight: 400;
+      display: inline-flex; align-items: center; gap: 3rem;
+      white-space: nowrap;
+    }
+    .marquee-item::after {
+      content: '✦'; color: var(--accent); font-size: .9rem;
+    }
+    .marquee-item em {
+      font-style: italic; color: var(--accent-2);
+    }
+
+    /* ═════════════════════ Section base ═══════════════ */
+    section { position: relative; padding: clamp(3.5rem, 6vw, 5.5rem) 0; }
+    .section-head {
+      display: grid; grid-template-columns: 260px 1fr;
+      gap: clamp(1.5rem, 4vw, 3.5rem);
+      align-items: end;
+      margin-bottom: clamp(2rem, 4vw, 3rem);
+    }
+    .section-num {
+      font-family: var(--serif); font-style: italic;
+      font-size: 1rem; color: var(--accent);
+      display: flex; align-items: center; gap: 1rem;
+    }
+    .section-num::after {
+      content: ''; flex: 1; height: 1px; background: var(--line);
+    }
+    .section-label {
+      font-size: .74rem; letter-spacing: .22em; text-transform: uppercase;
+      color: var(--ink-soft); margin-top: .8rem; margin-bottom: 1rem;
+      display: block;
+    }
+    .section-title {
+      font-family: var(--serif);
+      font-size: clamp(2.2rem, 4.2vw, 4rem);
+      font-weight: 300; line-height: 1.05;
+      letter-spacing: -.01em;
+    }
+    .section-title em { font-style: italic; color: var(--accent); }
+    .section-intro {
+      font-size: 1rem; color: var(--ink-soft);
+      max-width: 460px; line-height: 1.8;
+    }
+
+    /* ═════════════════════ Galerie ════════════════════ */
+    #galerie {
+      background: var(--paper-2);
+      padding: 0;
+    }
+    .gallery-wrap {
+      position: relative;
+      width: 100%; height: clamp(380px, 58vh, 560px);
+      overflow: hidden;
+    }
+    .gallery-track {
+      display: flex; height: 100%;
+      transition: transform 1s cubic-bezier(.77,0,.175,1);
+    }
+    .gallery-slide {
+      flex: 0 0 100%; height: 100%; position: relative;
+      overflow: hidden;
+    }
+    .gallery-slide img {
+      width: 100%; height: 100%; object-fit: cover;
+      object-position: center 20%;
+      transition: transform 8s ease-out;
+      filter: brightness(.95);
+    }
+    .gallery-slide.active img { transform: scale(1.05); }
+    .gallery-overlay {
+      position: absolute; inset: 0;
+      background: linear-gradient(to top,
+        rgba(14, 14, 13, 0.7) 0%,
+        rgba(14, 14, 13, 0.2) 45%,
+        transparent 75%);
+    }
+    .gallery-caption {
+      position: absolute; left: var(--gutter); right: var(--gutter); bottom: 2.2rem;
+      color: var(--paper); max-width: 540px;
+      transform: translateY(20px); opacity: 0;
+      transition: opacity .8s var(--ease) .3s, transform .8s var(--ease) .3s;
+    }
+    .gallery-slide.active .gallery-caption { transform: translateY(0); opacity: 1; }
+    .gallery-caption small {
+      display: inline-flex; align-items: center; gap: .7rem;
+      font-size: .7rem; letter-spacing: .2em; text-transform: uppercase;
+      color: var(--accent-2); margin-bottom: .6rem;
+    }
+    .gallery-caption small::before {
+      content: ''; width: 24px; height: 1px; background: var(--accent-2);
+    }
+    .gallery-caption h3 {
+      font-family: var(--serif);
+      font-size: clamp(1.6rem, 3vw, 2.4rem);
+      font-weight: 400; font-style: italic;
+      line-height: 1.2;
+    }
+
+    .gallery-counter {
+      position: absolute; top: 1.3rem; left: var(--gutter);
+      color: var(--paper); font-family: var(--serif);
+      font-size: 1rem; letter-spacing: .1em;
+      display: flex; align-items: center; gap: .7rem;
+    }
+    .gallery-counter .current { font-size: 1.3rem; font-style: italic; }
+    .gallery-counter .total { color: rgba(245, 241, 234, 0.5); font-size: .85rem; }
+
+    .gallery-controls {
+      position: absolute; top: 1.3rem; right: var(--gutter);
+      display: flex; gap: .6rem; z-index: 10;
+    }
+    .gallery-btn {
+      width: 46px; height: 46px;
+      border: 1px solid rgba(245, 241, 234, 0.4);
+      background: rgba(245, 241, 234, 0.08);
+      backdrop-filter: blur(6px);
+      color: var(--paper);
+      display: flex; align-items: center; justify-content: center;
+      transition: background .3s, border-color .3s, transform .2s;
+    }
+    .gallery-btn:hover {
+      background: rgba(245, 241, 234, 0.2);
+      border-color: var(--paper);
+      transform: scale(1.05);
+    }
+    .gallery-progress {
+      position: absolute; bottom: 0; left: 0; height: 2px;
+      background: var(--accent); width: 0%; z-index: 10;
+    }
+
+    /* ═════════════════════ Parcours ═══════════════════ */
+    #parcours {
+      background: var(--paper);
+    }
+    #parcours-canvas {
+      position: absolute; inset: 0; width: 100%; height: 100%;
+      pointer-events: none; opacity: .25;
+    }
+    .timeline {
+      position: relative;
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+    .timeline-group {
+      margin-bottom: 2.5rem;
+    }
+    .timeline-group:last-child { margin-bottom: 0; }
+    .timeline-group-title {
+      font-family: var(--serif); font-style: italic;
+      font-size: 1.3rem; font-weight: 400;
+      color: var(--ink);
+      padding-bottom: .7rem;
+      margin-bottom: 1.2rem;
+      border-bottom: 1px solid var(--line);
+      display: flex; align-items: center; gap: 1rem;
+    }
+    .timeline-group-title::before {
+      content: ''; width: 6px; height: 6px;
+      background: var(--accent); border-radius: 50%;
+    }
+
+    .tl-item {
+      display: grid; grid-template-columns: 170px 1fr;
+      gap: clamp(1rem, 3vw, 2.4rem);
+      padding: 1.3rem 0;
+      border-bottom: 1px solid var(--line);
+      opacity: 0; transform: translateY(15px);
+      transition: opacity .7s var(--ease), transform .7s var(--ease);
+      position: relative;
+    }
+    .tl-item:last-child { border-bottom: none; }
+    .tl-item.visible { opacity: 1; transform: translateY(0); }
+    .tl-item:hover { background: var(--paper-2); padding-left: 1rem; padding-right: 1rem; }
+    .tl-item { transition: opacity .7s var(--ease), transform .7s var(--ease), background .3s, padding .3s; }
+
+    .tl-date {
+      font-size: .76rem; letter-spacing: .14em; text-transform: uppercase;
+      color: var(--accent); font-weight: 500;
+      padding-top: .4rem;
+    }
+    .tl-content h3 {
+      font-family: var(--serif); font-size: 1.35rem;
+      font-weight: 500; line-height: 1.3;
+      margin-bottom: .2rem;
+    }
+    .tl-content .org {
+      font-size: .88rem; color: var(--mute);
+      font-style: italic; margin-bottom: .6rem;
+    }
+    .tl-content .desc {
+      font-size: .92rem; color: var(--ink-soft);
+      line-height: 1.8;
+    }
+    .tl-content .desc ul { padding-left: 0; margin-top: .3rem; }
+    .tl-content .desc li {
+      position: relative; padding-left: 1.4rem;
+      margin-bottom: .35rem;
+    }
+    .tl-content .desc li::before {
+      content: '─'; position: absolute; left: 0; top: 0;
+      color: var(--accent); font-weight: 600;
+    }
+
+    /* ═════════════════════ Compétences ════════════════ */
+    #competences {
+      background: var(--paper-2);
+      overflow: hidden;
+    }
+    #competences-canvas {
+      position: absolute; inset: 0; width: 100%; height: 100%;
+      pointer-events: none; opacity: .35;
+    }
+    .skills-grid {
+      position: relative; z-index: 1;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 1.5rem;
+    }
+    .skill-card {
+      padding: 1.8rem 1.6rem 1.6rem;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      position: relative; overflow: hidden;
+      opacity: 0; transform: translateY(20px);
+      transition: opacity .6s var(--ease), transform .6s var(--ease),
+                  border-color .4s, background .4s, box-shadow .4s;
+    }
+    .skill-card.visible { opacity: 1; transform: translateY(0); }
+    .skill-card:hover {
+      border-color: var(--accent);
+      box-shadow: 0 18px 40px -20px rgba(166, 116, 80, 0.25);
+      transform: translateY(-4px);
+    }
+    .skill-card::before {
+      content: ''; position: absolute;
+      top: 0; left: 0; width: 0; height: 2px;
+      background: var(--accent);
+      transition: width .5s var(--ease);
+    }
+    .skill-card:hover::before { width: 100%; }
+
+    .skill-num {
+      font-family: var(--serif); font-style: italic;
+      font-size: .9rem; color: var(--accent);
+      position: absolute; top: 1.2rem; right: 1.5rem;
+    }
+    .skill-icon {
+      font-size: 1.35rem; color: var(--accent);
+      margin-bottom: 1rem;
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 40px; height: 40px;
+      border: 1px solid var(--line);
+      transition: background .3s, color .3s, border-color .3s;
+    }
+    .skill-card:hover .skill-icon {
+      background: var(--accent); color: var(--paper);
+      border-color: var(--accent);
+    }
+    .skill-name {
+      font-family: var(--serif); font-size: 1.3rem;
+      font-weight: 500; margin-bottom: .45rem; line-height: 1.25;
+    }
+    .skill-desc {
+      font-size: .88rem; color: var(--mute);
+      line-height: 1.65; margin-bottom: .9rem;
+    }
+    .skill-tags {
+      display: flex; flex-wrap: wrap; gap: .4rem;
+    }
+    .skill-tag {
+      font-size: .7rem; letter-spacing: .08em;
+      padding: .3rem .7rem;
+      background: var(--paper-2);
+      color: var(--ink-soft);
+      border: 1px solid transparent;
+      transition: background .3s, color .3s, border-color .3s;
+    }
+    .skill-card:hover .skill-tag {
+      background: transparent; border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    /* ═════════════════════ Réalisations ═══════════════ */
+    #realisations {
+      background: var(--ink); color: var(--paper);
+    }
+    #realisations .section-title { color: var(--paper); }
+    #realisations .section-label { color: var(--mute-soft); }
+    #realisations .section-num::after { background: #2a2826; }
+    #realisations .section-intro { color: var(--mute-soft); }
+
+    .real-grid {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 1.2rem;
+    }
+    .real-card {
+      position: relative; overflow: hidden;
+      background: #1a1a17;
+      aspect-ratio: 4 / 3;
+      opacity: 0; transform: translateY(20px);
+      transition: opacity .6s var(--ease), transform .6s var(--ease);
+    }
+    .real-card.visible { opacity: 1; transform: translateY(0); }
+    .real-card.span-6 { grid-column: span 6; aspect-ratio: 16 / 10; }
+    .real-card.span-4 { grid-column: span 4; aspect-ratio: 1 / 1; }
+    .real-card.span-8 { grid-column: span 8; aspect-ratio: 16 / 9; }
+
+    .real-bg {
+      position: absolute; inset: 0;
+      display: flex; align-items: center; justify-content: center;
+      transition: transform .8s var(--ease);
+    }
+    .real-card:hover .real-bg { transform: scale(1.05); }
+    .real-bg .glyph {
+      font-size: 4rem; opacity: .35;
+      color: var(--accent-2);
+      transition: opacity .4s, transform .4s;
+    }
+    .real-card:hover .real-bg .glyph {
+      opacity: .15; transform: translateY(-8px);
+    }
+
+    .real-info {
+      position: absolute; inset: 0;
+      display: flex; flex-direction: column; justify-content: flex-end;
+      padding: 2rem;
+      background: linear-gradient(to top,
+        rgba(14, 14, 13, 0.92) 0%,
+        rgba(14, 14, 13, 0.5) 40%,
+        transparent 75%);
+    }
+    .real-cat {
+      font-size: .7rem; letter-spacing: .18em; text-transform: uppercase;
+      color: var(--accent-2); margin-bottom: .6rem;
+      transform: translateY(8px); opacity: 0;
+      transition: transform .4s var(--ease), opacity .4s;
+    }
+    .real-title {
+      font-family: var(--serif); font-size: 1.4rem;
+      font-weight: 400; line-height: 1.3;
+      color: var(--paper);
+      transform: translateY(8px); opacity: 0;
+      transition: transform .5s var(--ease) .05s, opacity .5s .05s;
+    }
+    .real-card:hover .real-cat,
+    .real-card:hover .real-title {
+      transform: translateY(0); opacity: 1;
+    }
+    .real-card .arrow {
+      position: absolute; top: 1.5rem; right: 1.5rem;
+      width: 36px; height: 36px;
+      border: 1px solid rgba(245, 241, 234, 0.3);
+      display: flex; align-items: center; justify-content: center;
+      color: var(--paper-2);
+      opacity: 0; transform: scale(.85);
+      transition: opacity .3s, transform .3s, background .3s;
+    }
+    .real-card:hover .arrow {
+      opacity: 1; transform: scale(1);
+      background: var(--accent); border-color: var(--accent);
+    }
+
+    /* ═════════════════════ Projets ════════════════════ */
+    #projets {
+      background: var(--paper);
+    }
+    #projets-canvas {
+      position: absolute; inset: 0; width: 100%; height: 100%;
+      pointer-events: none; opacity: .25;
+    }
+    .projets-list {
+      position: relative; z-index: 1;
+      max-width: 1080px; margin: 0 auto;
+    }
+    .projet-item {
+      display: grid;
+      grid-template-columns: 70px 1fr auto;
+      align-items: center;
+      gap: 1.6rem; padding: 1.6rem 1rem;
+      border-bottom: 1px solid var(--line);
+      position: relative; overflow: hidden;
+      opacity: 0; transform: translateY(15px);
+      transition: opacity .6s var(--ease), transform .6s var(--ease),
+                  padding .35s var(--ease);
+    }
+    .projet-item:first-child { border-top: 1px solid var(--line); }
+    .projet-item.visible { opacity: 1; transform: translateY(0); }
+    .projet-item::before {
+      content: ''; position: absolute; bottom: -1px; left: 0;
+      width: 0; height: 2px; background: var(--accent);
+      transition: width .6s var(--ease);
+      z-index: 1;
+    }
+    .projet-item:hover::before { width: 100%; }
+    .projet-sweep {
+      position: absolute; inset: 0;
+      background: linear-gradient(90deg, rgba(166, 116, 80, 0.06), transparent);
+      transform: scaleX(0); transform-origin: left;
+      transition: transform .5s var(--ease);
+      pointer-events: none;
+    }
+    .projet-item:hover .projet-sweep { transform: scaleX(1); }
+    .projet-item:hover { padding-left: 1.5rem; }
+
+    .projet-num {
+      font-family: var(--serif); font-style: italic;
+      font-size: 2.2rem; font-weight: 400;
+      color: var(--mute-soft); line-height: 1;
+      transition: color .3s, transform .3s;
+      position: relative; z-index: 1;
+    }
+    .projet-item:hover .projet-num {
+      color: var(--accent); transform: translateX(6px);
+    }
+    .projet-info { position: relative; z-index: 1; }
+    .projet-name {
+      font-family: var(--serif); font-size: 1.35rem;
+      font-weight: 500; margin-bottom: .25rem; line-height: 1.3;
+    }
+    .projet-desc {
+      font-size: .9rem; color: var(--mute);
+      line-height: 1.6; max-width: 640px;
+    }
+    .projet-tags {
+      display: flex; flex-wrap: wrap; gap: .4rem;
+      margin-top: .55rem;
+    }
+    .projet-tag {
+      font-size: .68rem; letter-spacing: .1em;
+      padding: .25rem .65rem;
+      border: 1px solid var(--line); color: var(--mute);
+      transition: border-color .3s, color .3s;
+    }
+    .projet-item:hover .projet-tag {
+      border-color: var(--accent); color: var(--accent);
+    }
+    .projet-arrow {
+      font-size: 1.4rem; color: var(--mute-soft);
+      transition: color .3s, transform .3s;
+      position: relative; z-index: 1;
+    }
+    .projet-item:hover .projet-arrow {
+      color: var(--accent); transform: translateX(10px);
+    }
+
+    /* ═════════════════════ Contact ════════════════════ */
+    #contact {
+      background: var(--ink); color: var(--paper);
+      overflow: hidden;
+    }
+    #contact .section-title { color: var(--paper); }
+    #contact .section-label { color: var(--mute-soft); }
+    #contact .section-num::after { background: #2a2826; }
+    #contact-canvas {
+      position: absolute; inset: 0; width: 100%; height: 100%;
+      pointer-events: none; opacity: .4;
+    }
+    .contact-grid {
+      position: relative; z-index: 1;
+      display: grid; grid-template-columns: 1.2fr .8fr;
+      gap: clamp(2rem, 6vw, 5rem);
+      align-items: start;
+    }
+
+    .contact-form { display: flex; flex-direction: column; gap: 1.4rem; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem; }
+    .form-field { position: relative; }
+    .form-field label {
+      display: block;
+      font-size: .7rem; letter-spacing: .18em; text-transform: uppercase;
+      color: var(--mute-soft); margin-bottom: .55rem;
+    }
+    .form-field input,
+    .form-field textarea {
+      width: 100%;
+      background: transparent;
+      border: none;
+      border-bottom: 1px solid #3a3631;
+      padding: .65rem 0;
+      color: var(--paper);
+      font-size: 1rem; font-weight: 300;
+      transition: border-color .3s;
+    }
+    .form-field input:focus,
+    .form-field textarea:focus {
+      outline: none; border-bottom-color: var(--accent);
+    }
+    .form-field textarea {
+      resize: vertical; min-height: 110px; line-height: 1.6;
+    }
+    .form-submit {
+      align-self: flex-start;
+      margin-top: .5rem;
+    }
+    .form-status {
+      font-size: .85rem;
+      padding: .8rem 1.2rem;
+      border-left: 2px solid var(--accent);
+      background: rgba(166, 116, 80, 0.08);
+      display: none;
+    }
+    .form-status.show { display: block; }
+    .form-status.error { border-color: #e0635a; background: rgba(224, 99, 90, 0.08); }
+
+    .contact-aside {
+      border-left: 1px solid #2a2826;
+      padding-left: clamp(1rem, 4vw, 3rem);
+    }
+    .contact-aside h3 {
+      font-family: var(--serif); font-style: italic;
+      font-size: 1.35rem; font-weight: 400;
+      margin-bottom: 1.2rem; color: var(--paper);
+    }
+    .contact-line {
+      display: flex; align-items: center; gap: .9rem;
+      padding: .8rem 0;
+      border-bottom: 1px solid #2a2826;
+      color: var(--paper-2);
+      transition: color .3s, transform .3s, padding-left .3s;
+    }
+    .contact-line:last-child { border-bottom: none; }
+    .contact-line:hover {
+      color: var(--accent-2);
+      padding-left: .4rem;
+    }
+    .contact-line .icon {
+      width: 18px; flex-shrink: 0; color: var(--accent);
+    }
+    .contact-line .lbl {
+      font-size: .68rem; letter-spacing: .16em; text-transform: uppercase;
+      color: var(--mute); display: block; margin-bottom: .15rem;
+    }
+    .contact-line .val { font-size: .95rem; }
+
+    /* ═════════════════════ Footer ═════════════════════ */
+    footer {
+      background: var(--ink); color: var(--mute);
+      border-top: 1px solid #1f1d1a;
+      padding: 1.6rem 0;
+      font-size: .78rem; letter-spacing: .06em;
+    }
+    footer .wrap {
+      display: flex; justify-content: space-between; align-items: center;
+      flex-wrap: wrap; gap: 1rem;
+    }
+    footer em { color: var(--accent); font-style: italic; }
+    footer .back-top {
+      display: inline-flex; align-items: center; gap: .6rem;
+      letter-spacing: .14em; text-transform: uppercase;
+      color: var(--mute-soft);
+      transition: color .3s;
+    }
+    footer .back-top:hover { color: var(--accent); }
+
+    /* ═════════════════════ Animations ═════════════════ */
+    @keyframes fadeUp { to { opacity: 1; transform: translateY(0); } }
+    @keyframes revealUp { to { opacity: 1; transform: translateY(0); } }
+    @keyframes scrollLine { 0% { left: -100%; } 50% { left: 100%; } 100% { left: 100%; } }
+    @keyframes marquee { to { transform: translateX(-50%); } }
+    @keyframes pulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(166, 116, 80, 0); }
+      50% { box-shadow: 0 0 0 6px rgba(166, 116, 80, 0.15); }
+    }
+    @keyframes pulse-green {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(76, 160, 85, 0); }
+      50% { box-shadow: 0 0 0 5px rgba(76, 160, 85, 0.25); }
+    }
+
+    /* ═════════════════════ Responsive ═════════════════ */
+    @media (max-width: 980px) {
+      .hero-grid { grid-template-columns: 1fr; gap: 3rem; }
+      .hero-photo { max-width: 380px; margin: 0; }
+      .hero-foot { display: none; }
+      .section-head { grid-template-columns: 1fr; gap: 1rem; align-items: start; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .contact-aside { border-left: none; padding-left: 0; border-top: 1px solid #2a2826; padding-top: 2rem; }
+      .real-grid { grid-template-columns: repeat(6, 1fr); }
+      .real-card.span-6, .real-card.span-8 { grid-column: span 6; aspect-ratio: 16 / 10; }
+      .real-card.span-4 { grid-column: span 3; aspect-ratio: 4 / 3; }
+      .tl-item { grid-template-columns: 1fr; gap: .4rem; }
+      .tl-date { padding-top: 0; }
+    }
+    @media (max-width: 720px) {
+      .nav-links { display: none; }
+      .hamburger { display: flex; }
+      #hero { padding-top: calc(var(--nav-h) + 1.5rem); min-height: auto; padding-bottom: 3rem; }
+      .hero-title { font-size: clamp(2.6rem, 12vw, 4.2rem); }
+      .marquee-item { font-size: 1.1rem; gap: 2rem; }
+      .form-row { grid-template-columns: 1fr; }
+      .real-grid { grid-template-columns: repeat(2, 1fr); }
+      .real-card, .real-card.span-6, .real-card.span-8, .real-card.span-4 {
+        grid-column: span 2; aspect-ratio: 4 / 3;
+      }
+      .projet-item { grid-template-columns: 50px 1fr; gap: 1.2rem; padding: 1.8rem .5rem; }
+      .projet-num { font-size: 2rem; }
+      .projet-arrow { display: none; }
+      .gallery-wrap { height: 75vh; min-height: 460px; }
+      .gallery-caption { bottom: 2.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Aller au contenu principal</a>
+
+  <!-- ─── Navigation ────────────────────────────────── -->
+  <nav id="navbar" aria-label="Navigation principale">
+    <div class="wrap">
+      <a href="#hero" class="nav-logo" aria-label="Accueil — Romuald Azantchessou">
+        Romuald<em>.</em>A
+      </a>
+      <ul class="nav-links">
+        <li><a href="#parcours"><span class="num">01</span>Parcours</a></li>
+        <li><a href="#competences"><span class="num">02</span>Compétences</a></li>
+        <li><a href="#realisations"><span class="num">03</span>Réalisations</a></li>
+        <li><a href="#projets"><span class="num">04</span>Projets</a></li>
+        <li><a href="#contact"><span class="num">05</span>Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <a href="#parcours"     data-close><span class="num">01</span>Parcours</a>
+    <a href="#competences"  data-close><span class="num">02</span>Compétences</a>
+    <a href="#realisations" data-close><span class="num">03</span>Réalisations</a>
+    <a href="#projets"      data-close><span class="num">04</span>Projets</a>
+    <a href="#contact"      data-close><span class="num">05</span>Contact</a>
+  </div>
+
+  <main id="main">
+
+    <!-- ─── Hero ──────────────────────────────────────── -->
+    <section id="hero" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <canvas id="hero-canvas" aria-hidden="true"></canvas>
+
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <p class="hero-eyebrow">Portfolio · 2025 / 2026</p>
+          <h1 class="hero-title" id="hero-title">
+            <span class="line"><span>Romuald</span></span>
+            <span class="line"><span><em>Azantchessou</em></span></span>
+          </h1>
+          <p class="hero-role">Ingénieur pédagogique multimédia — Montpellier</p>
+          <p class="hero-desc">
+            Concepteur de dispositifs apprenants inclusifs. J'allie ingénierie e-learning,
+            scénarisation pédagogique et pensée critique pour transformer les pratiques de formation.
+          </p>
+          <div class="hero-cta-row">
+            <a href="#realisations" class="btn btn-primary">
+              <span>Découvrir mon travail</span>
+              <svg width="14" height="10" viewBox="0 0 14 10" fill="none" aria-hidden="true">
+                <path d="M1 5h12M9 1l4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-ghost">
+              <span>Me contacter</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-photo">
+          <img src="photo2.jpeg"
+               alt="Romuald Azantchessou — portrait professionnel"
+               width="460" height="575"
+               fetchpriority="high" decoding="async" />
+          <div class="hero-photo-tag" aria-label="Statut : disponible en alternance">Disponible · Alternance</div>
+          <div class="hero-photo-meta">
+            <strong>Master ACEF</strong>
+            <span>Université Paul Valéry · Montpellier</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-foot" aria-hidden="true">
+        <span class="scroll"><span class="scroll-line"></span> Défiler</span>
+        <span>FR · EN · 🇫🇷 / 🇧🇯</span>
+      </div>
+    </section>
+
+    <!-- ─── Marquee bandeau ────────────────────────────── -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span class="marquee-item">Ingénierie pédagogique <em>—</em> E-Learning</span>
+        <span class="marquee-item">AFEST <em>—</em> Action de Formation en Situation de Travail</span>
+        <span class="marquee-item">Scénarisation <em>—</em> Storyboard pédagogique</span>
+        <span class="marquee-item">Moodle <em>·</em> H5P <em>·</em> Genially <em>·</em> Canva</span>
+        <span class="marquee-item">Pédagogie inclusive <em>—</em> Différenciation</span>
+        <span class="marquee-item">Philosophie <em>—</em> Pensée critique</span>
+        <!-- Duplicata pour boucle continue -->
+        <span class="marquee-item">Ingénierie pédagogique <em>—</em> E-Learning</span>
+        <span class="marquee-item">AFEST <em>—</em> Action de Formation en Situation de Travail</span>
+        <span class="marquee-item">Scénarisation <em>—</em> Storyboard pédagogique</span>
+        <span class="marquee-item">Moodle <em>·</em> H5P <em>·</em> Genially <em>·</em> Canva</span>
+        <span class="marquee-item">Pédagogie inclusive <em>—</em> Différenciation</span>
+        <span class="marquee-item">Philosophie <em>—</em> Pensée critique</span>
+      </div>
+    </div>
+
+    <!-- ─── Galerie ────────────────────────────────────── -->
+    <section id="galerie" aria-label="Galerie de portraits">
+      <div class="gallery-wrap">
+        <div class="gallery-track" id="galleryTrack">
+
+          <div class="gallery-slide active">
+            <img src="photo1.jpeg"
+                 alt="Portrait illustré de Romuald Azantchessou — dessin au crayon"
+                 loading="lazy" decoding="async"
+                 width="1440" height="720" />
+            <div class="gallery-overlay" aria-hidden="true"></div>
+            <div class="gallery-caption">
+              <small>Ingénieur Pédagogique Multimédia</small>
+              <h3>Concevoir, former, innover — au croisement de la pédagogie et du numérique.</h3>
+            </div>
+          </div>
+
+          <div class="gallery-slide">
+            <img src="photo2.jpeg"
+                 alt="Romuald Azantchessou — portrait professionnel"
+                 loading="lazy" decoding="async"
+                 width="1440" height="720" />
+            <div class="gallery-overlay" aria-hidden="true"></div>
+            <div class="gallery-caption">
+              <small>Sciences de l'éducation & Formation</small>
+              <h3>Un parcours universitaire engagé — Université Paul Valéry, Montpellier.</h3>
+            </div>
+          </div>
+
+          <div class="gallery-slide">
+            <img src="photo3.jpeg"
+                 alt="Romuald Azantchessou — portrait professionnel debout"
+                 loading="lazy" decoding="async"
+                 width="1440" height="720" />
+            <div class="gallery-overlay" aria-hidden="true"></div>
+            <div class="gallery-caption">
+              <small>Pédagogie inclusive & e-Learning</small>
+              <h3>Du Bénin à Montpellier — un parcours d'engagement au service des apprenants.</h3>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="gallery-counter" aria-hidden="true">
+          <span class="current" id="galCurrent">01</span>
+          <span>/</span>
+          <span class="total" id="galTotal">03</span>
+        </div>
+
+        <div class="gallery-controls">
+          <button class="gallery-btn" id="prevBtn" aria-label="Diapositive précédente">
+            <svg width="16" height="12" viewBox="0 0 16 12" fill="none" aria-hidden="true">
+              <path d="M15 6H1M5 1L1 6l4 5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <button class="gallery-btn" id="nextBtn" aria-label="Diapositive suivante">
+            <svg width="16" height="12" viewBox="0 0 16 12" fill="none" aria-hidden="true">
+              <path d="M1 6h14M11 1l4 5-4 5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </div>
+
+        <div class="gallery-progress" id="galProgress" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- ─── Parcours ──────────────────────────────────── -->
+    <section id="parcours" aria-labelledby="parcours-title">
+      <canvas id="parcours-canvas" aria-hidden="true"></canvas>
+      <div class="wrap">
+        <header class="section-head">
+          <div>
+            <p class="section-num"><span>01</span></p>
+            <p class="section-label">Parcours</p>
+            <h2 class="section-title" id="parcours-title">Mon<br><em>itinéraire</em></h2>
+          </div>
+          <p class="section-intro">
+            Quatre années d'enseignement entre le Bénin et la France, complétées par une
+            spécialisation en ingénierie pédagogique. Chaque étape a forgé une conviction :
+            la pédagogie est un acte d'inclusion.
+          </p>
+        </header>
+
+        <div class="timeline" id="timeline">
+
+          <div class="timeline-group">
+            <h3 class="timeline-group-title">Expériences professionnelles</h3>
+
+            <article class="tl-item">
+              <p class="tl-date">Déc. 2025 — Fév. 2026</p>
+              <div class="tl-content">
+                <h3>Stagiaire — Ingénieur pédagogique</h3>
+                <p class="org">Léo-Lagrange Sport Occitanie, Montpellier</p>
+                <div class="desc">
+                  <ul>
+                    <li>Analyse des besoins et définition des objectifs pédagogiques — projet AFEST pour animateurs socio-sportifs</li>
+                    <li>Conception multimédia et pré-pilotage d'une formation asynchrone</li>
+                    <li>Intégration de contenus multimédias sur Moodle</li>
+                    <li>Veille techno-pédagogique</li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+
+            <article class="tl-item">
+              <p class="tl-date">Janv. 2025 — Mai 2025</p>
+              <div class="tl-content">
+                <h3>Professeur particulier de français</h3>
+                <p class="org">Acadomia, Montpellier</p>
+                <div class="desc">
+                  <ul>
+                    <li>Accompagnement pédagogique hybride (présentiel et digital) de deux élèves en classe de 4ème</li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+
+            <article class="tl-item">
+              <p class="tl-date">Sept. 2022 — Juin 2024</p>
+              <div class="tl-content">
+                <h3>Intervenant psychoéducatif</h3>
+                <p class="org">NIS School, Bénin</p>
+                <div class="desc">
+                  <ul>
+                    <li>Accompagnement d'élèves à besoins scolaires spécifiques au niveau premier cycle secondaire</li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+
+            <article class="tl-item">
+              <p class="tl-date">Nov. 2021 — Juin 2024</p>
+              <div class="tl-content">
+                <h3>Professeur de Philosophie</h3>
+                <p class="org">CEG Public 1 Kandi, Bénin</p>
+                <div class="desc">
+                  <ul>
+                    <li>Enseignement, apprentissage et évaluation de la philosophie en seconde, première et terminale du secondaire</li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="timeline-group">
+            <h3 class="timeline-group-title">Formation</h3>
+
+            <article class="tl-item">
+              <p class="tl-date">En cours · 2025-2026</p>
+              <div class="tl-content">
+                <h3>Master Sciences de l'éducation et de la formation</h3>
+                <p class="org">Parcours ACEF — Université Paul Valéry, Montpellier</p>
+                <div class="desc">Analyse et Conception en Éducation et Formation.</div>
+              </div>
+            </article>
+
+            <article class="tl-item">
+              <p class="tl-date">2024 — 2025</p>
+              <div class="tl-content">
+                <h3>Licence 3 — Philosophie</h3>
+                <p class="org">Université Paul Valéry, Montpellier</p>
+              </div>
+            </article>
+
+            <article class="tl-item">
+              <p class="tl-date">2017 — 2020</p>
+              <div class="tl-content">
+                <h3>BAPES — Licence professionnelle</h3>
+                <p class="org">École Normale Supérieure de Porto-Novo, Bénin</p>
+                <div class="desc">Brevet d'Aptitude au Professorat de l'Enseignement Secondaire en Philosophie.</div>
+              </div>
+            </article>
+
+            <article class="tl-item">
+              <p class="tl-date">2016</p>
+              <div class="tl-content">
+                <h3>Baccalauréat A1 — Lettres, Langues et Sciences Humaines</h3>
+                <p class="org">Collège d'Enseignement Général 1 de Covè, Bénin</p>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── Compétences ───────────────────────────────── -->
+    <section id="competences" aria-labelledby="competences-title">
+      <canvas id="competences-canvas" aria-hidden="true"></canvas>
+      <div class="wrap">
+        <header class="section-head">
+          <div>
+            <p class="section-num"><span>02</span></p>
+            <p class="section-label">Compétences</p>
+            <h2 class="section-title" id="competences-title">Expertise<br><em>& savoir-faire</em></h2>
+          </div>
+          <p class="section-intro">
+            Six domaines au cœur de mon métier d'ingénieur pédagogique. De l'analyse
+            des besoins au déploiement, en passant par la scénarisation et l'inclusion.
+          </p>
+        </header>
+
+        <div class="skills-grid">
+
+          <article class="skill-card">
+            <span class="skill-num">01</span>
+            <div class="skill-icon" aria-hidden="true">⬡</div>
+            <h3 class="skill-name">Outils auteurs e-learning</h3>
+            <p class="skill-desc">Conception de modules e-learning interactifs et engageants, du storyboard à la publication SCORM.</p>
+            <div class="skill-tags">
+              <span class="skill-tag">Canva</span>
+              <span class="skill-tag">Genially</span>
+              <span class="skill-tag">H5P</span>
+              <span class="skill-tag">Moodle</span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <span class="skill-num">02</span>
+            <div class="skill-icon" aria-hidden="true">◈</div>
+            <h3 class="skill-name">Scénarisation pédagogique</h3>
+            <p class="skill-desc">Conception de parcours, activités et modalités d'évaluation alignés sur les objectifs visés.</p>
+            <div class="skill-tags">
+              <span class="skill-tag">Storyboard</span>
+              <span class="skill-tag">Parcours</span>
+              <span class="skill-tag">Évaluation</span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <span class="skill-num">03</span>
+            <div class="skill-icon" aria-hidden="true">◇</div>
+            <h3 class="skill-name">Analyse des besoins</h3>
+            <p class="skill-desc">Définition des objectifs pédagogiques à partir d'une analyse fine des besoins terrain et des référentiels.</p>
+            <div class="skill-tags">
+              <span class="skill-tag">Diagnostic</span>
+              <span class="skill-tag">AFEST</span>
+              <span class="skill-tag">Référentiels</span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <span class="skill-num">04</span>
+            <div class="skill-icon" aria-hidden="true">△</div>
+            <h3 class="skill-name">Pédagogie inclusive</h3>
+            <p class="skill-desc">Accompagnement d'apprenants à besoins spécifiques et adaptation des dispositifs aux profils.</p>
+            <div class="skill-tags">
+              <span class="skill-tag">Différenciation</span>
+              <span class="skill-tag">Accessibilité</span>
+              <span class="skill-tag">Bienveillance</span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <span class="skill-num">05</span>
+            <div class="skill-icon" aria-hidden="true">○</div>
+            <h3 class="skill-name">Gestion de projet</h3>
+            <p class="skill-desc">Pilotage de projets pédagogiques de la conception au déploiement, en mode collaboratif.</p>
+            <div class="skill-tags">
+              <span class="skill-tag">Planification</span>
+              <span class="skill-tag">Coordination</span>
+              <span class="skill-tag">Suivi</span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <span class="skill-num">06</span>
+            <div class="skill-icon" aria-hidden="true">◻</div>
+            <h3 class="skill-name">Philosophie & didactique</h3>
+            <p class="skill-desc">Enseignement de la philosophie au secondaire — argumentation, pensée critique, transmission.</p>
+            <div class="skill-tags">
+              <span class="skill-tag">Didactique</span>
+              <span class="skill-tag">Argumentation</span>
+              <span class="skill-tag">Pensée critique</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── Réalisations ──────────────────────────────── -->
+    <section id="realisations" aria-labelledby="realisations-title">
+      <div class="wrap">
+        <header class="section-head">
+          <div>
+            <p class="section-num"><span>03</span></p>
+            <p class="section-label">Réalisations</p>
+            <h2 class="section-title" id="realisations-title">Travaux<br><em>sélectionnés</em></h2>
+          </div>
+          <p class="section-intro">
+            Une sélection de productions issues de mes expériences en ingénierie pédagogique.
+            Du dispositif AFEST aux accompagnements inclusifs.
+          </p>
+        </header>
+
+        <div class="real-grid">
+
+          <article class="real-card span-6">
+            <div class="real-bg" style="background: linear-gradient(135deg, #1a2233 0%, #2a3445 100%);">
+              <span class="glyph" aria-hidden="true">📚</span>
+            </div>
+            <div class="real-info">
+              <p class="real-cat">E-Learning · Léo-Lagrange</p>
+              <h3 class="real-title">Formation AFEST animateurs socio-sportifs</h3>
+            </div>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </article>
+
+          <article class="real-card span-6">
+            <div class="real-bg" style="background: linear-gradient(135deg, #1c2e26 0%, #2a3d33 100%);">
+              <span class="glyph" aria-hidden="true">🎓</span>
+            </div>
+            <div class="real-info">
+              <p class="real-cat">Conception · Multimédia</p>
+              <h3 class="real-title">Module e-learning asynchrone — animation & socio-sport</h3>
+            </div>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </article>
+
+          <article class="real-card span-4">
+            <div class="real-bg" style="background: linear-gradient(135deg, #2d2410 0%, #3a3018 100%);">
+              <span class="glyph" aria-hidden="true">🖥️</span>
+            </div>
+            <div class="real-info">
+              <p class="real-cat">Intégration · Moodle</p>
+              <h3 class="real-title">Intégration de contenus multimédias sur LMS</h3>
+            </div>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </article>
+
+          <article class="real-card span-4">
+            <div class="real-bg" style="background: linear-gradient(135deg, #221b2e 0%, #2c2438 100%);">
+              <span class="glyph" aria-hidden="true">📋</span>
+            </div>
+            <div class="real-info">
+              <p class="real-cat">Ingénierie · Formation</p>
+              <h3 class="real-title">Plaquettes selon référentiels officiels</h3>
+            </div>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </article>
+
+          <article class="real-card span-4">
+            <div class="real-bg" style="background: linear-gradient(135deg, #1b2530 0%, #25303b 100%);">
+              <span class="glyph" aria-hidden="true">🤝</span>
+            </div>
+            <div class="real-info">
+              <p class="real-cat">Pédagogie · Inclusive</p>
+              <h3 class="real-title">Accompagnement d'élèves à besoins spécifiques</h3>
+            </div>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </article>
+
+          <article class="real-card span-8">
+            <div class="real-bg" style="background: linear-gradient(135deg, #2a1d24 0%, #3a2832 100%);">
+              <span class="glyph" aria-hidden="true">💡</span>
+            </div>
+            <div class="real-info">
+              <p class="real-cat">Veille · Techno-pédagogique</p>
+              <h3 class="real-title">Veille et innovation pédagogique continue</h3>
+            </div>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── Projets ───────────────────────────────────── -->
+    <section id="projets" aria-labelledby="projets-title">
+      <canvas id="projets-canvas" aria-hidden="true"></canvas>
+      <div class="wrap">
+        <header class="section-head">
+          <div>
+            <p class="section-num"><span>04</span></p>
+            <p class="section-label">Projets</p>
+            <h2 class="section-title" id="projets-title">Projets<br><em>notables</em></h2>
+          </div>
+          <p class="section-intro">
+            Quatre projets représentatifs de ma démarche : analyser, scénariser, déployer, accompagner.
+          </p>
+        </header>
+
+        <div class="projets-list">
+
+          <article class="projet-item">
+            <div class="projet-sweep" aria-hidden="true"></div>
+            <span class="projet-num">01</span>
+            <div class="projet-info">
+              <h3 class="projet-name">Projet AFEST — Léo-Lagrange</h3>
+              <p class="projet-desc">Conception et pré-pilotage d'un dispositif AFEST pour animateurs socio-sportifs, de l'analyse des besoins au déploiement sur Moodle.</p>
+              <div class="projet-tags">
+                <span class="projet-tag">AFEST</span>
+                <span class="projet-tag">Moodle</span>
+                <span class="projet-tag">E-learning</span>
+              </div>
+            </div>
+            <span class="projet-arrow" aria-hidden="true">→</span>
+          </article>
+
+          <article class="projet-item">
+            <div class="projet-sweep" aria-hidden="true"></div>
+            <span class="projet-num">02</span>
+            <div class="projet-info">
+              <h3 class="projet-name">Scénarisation de formation asynchrone</h3>
+              <p class="projet-desc">Conception multimédia complète d'une formation en ligne en animation et socio-sport avec Canva, Genially et H5P.</p>
+              <div class="projet-tags">
+                <span class="projet-tag">Canva</span>
+                <span class="projet-tag">Genially</span>
+                <span class="projet-tag">H5P</span>
+                <span class="projet-tag">Scénarisation</span>
+              </div>
+            </div>
+            <span class="projet-arrow" aria-hidden="true">→</span>
+          </article>
+
+          <article class="projet-item">
+            <div class="projet-sweep" aria-hidden="true"></div>
+            <span class="projet-num">03</span>
+            <div class="projet-info">
+              <h3 class="projet-name">Accompagnement pédagogique hybride</h3>
+              <p class="projet-desc">Suivi personnalisé d'élèves en difficulté via une approche mixte présentiel/digital chez Acadomia Montpellier.</p>
+              <div class="projet-tags">
+                <span class="projet-tag">Hybride</span>
+                <span class="projet-tag">Différenciation</span>
+                <span class="projet-tag">Suivi individuel</span>
+              </div>
+            </div>
+            <span class="projet-arrow" aria-hidden="true">→</span>
+          </article>
+
+          <article class="projet-item">
+            <div class="projet-sweep" aria-hidden="true"></div>
+            <span class="projet-num">04</span>
+            <div class="projet-info">
+              <h3 class="projet-name">Dispositif d'inclusion scolaire — NIS School</h3>
+              <p class="projet-desc">Mise en place d'un accompagnement psychoéducatif pour des élèves à besoins spécifiques au Bénin, intégrant pédagogie différenciée et inclusive.</p>
+              <div class="projet-tags">
+                <span class="projet-tag">Inclusion</span>
+                <span class="projet-tag">Psychoéducation</span>
+                <span class="projet-tag">Différenciation</span>
+              </div>
+            </div>
+            <span class="projet-arrow" aria-hidden="true">→</span>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── Contact ───────────────────────────────────── -->
+    <section id="contact" aria-labelledby="contact-title">
+      <canvas id="contact-canvas" aria-hidden="true"></canvas>
+      <div class="wrap">
+        <header class="section-head">
+          <div>
+            <p class="section-num"><span>05</span></p>
+            <p class="section-label">Contact</p>
+            <h2 class="section-title" id="contact-title">Travaillons<br><em>ensemble</em></h2>
+          </div>
+          <p class="section-intro">
+            Alternant disponible · Master 2 ACEF · Montpellier, France.
+            Pour échanger sur un projet, une opportunité ou simplement vous rencontrer.
+          </p>
+        </header>
+
+        <div class="contact-grid">
+          <!--
+            Formulaire : remplacer YOUR_FORM_ID par l'ID Formspree
+            (https://formspree.io — créez un compte, récupérez l'endpoint).
+            Sans configuration, le formulaire échouera mais les coordonnées
+            à droite restent fonctionnelles.
+          -->
+          <form class="contact-form"
+                id="contactForm"
+                action="https://formspree.io/f/YOUR_FORM_ID"
+                method="POST"
+                aria-label="Formulaire de contact">
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="cf-name">Nom</label>
+                <input id="cf-name" name="name" type="text" required autocomplete="name" />
+              </div>
+              <div class="form-field">
+                <label for="cf-email">E-mail</label>
+                <input id="cf-email" name="email" type="email" required autocomplete="email" />
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="cf-subject">Sujet</label>
+              <input id="cf-subject" name="subject" type="text" required />
+            </div>
+
+            <div class="form-field">
+              <label for="cf-message">Message</label>
+              <textarea id="cf-message" name="message" rows="4" required></textarea>
+            </div>
+
+            <!-- Honeypot anti-spam -->
+            <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"
+                   style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;" aria-hidden="true" />
+
+            <button type="submit" class="btn btn-primary form-submit">
+              <span>Envoyer le message</span>
+              <svg width="14" height="10" viewBox="0 0 14 10" fill="none" aria-hidden="true">
+                <path d="M1 5h12M9 1l4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+
+          <aside class="contact-aside">
+            <h3>Coordonnées directes</h3>
+
+            <a href="mailto:romualdazantchessou@yahoo.com" class="contact-line">
+              <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"/>
+                <path d="m2 7 10 7 10-7"/>
+              </svg>
+              <span>
+                <span class="lbl">E-mail</span>
+                <span class="val">romualdazantchessou@yahoo.com</span>
+              </span>
+            </a>
+
+            <a href="tel:+33753308811" class="contact-line">
+              <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.18 6.18l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              <span>
+                <span class="lbl">Téléphone</span>
+                <span class="val">+33 7 53 30 88 11</span>
+              </span>
+            </a>
+
+            <a href="https://www.linkedin.com/in/romuald-azantchessou-973130383" target="_blank" rel="noopener noreferrer" class="contact-line">
+              <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                <rect x="2" y="9" width="4" height="12"/>
+                <circle cx="4" cy="4" r="2"/>
+              </svg>
+              <span>
+                <span class="lbl">LinkedIn</span>
+                <span class="val">romuald-azantchessou</span>
+              </span>
+            </a>
+
+            <div class="contact-line" style="cursor:default;">
+              <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+              <span>
+                <span class="lbl">Localisation</span>
+                <span class="val">Montpellier, Occitanie</span>
+              </span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ─── Footer ──────────────────────────────────────── -->
+  <footer>
+    <div class="wrap">
+      <p>&copy; 2026 Romuald Azantchessou <em>—</em> Ingénieur pédagogique multimédia · Montpellier</p>
+      <a href="#hero" class="back-top">
+        Retour en haut
+        <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+          <path d="M6 11V1M1 5l5-4 5 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+  <!-- ═════════════════ JavaScript ═══════════════════ -->
+  <script>
+  (function() {
+    'use strict';
+
+    const motionOK = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    /* ── Navbar scroll state ────────────────────────── */
+    const nav = document.getElementById('navbar');
+    let ticking = false;
+    window.addEventListener('scroll', () => {
+      if (!ticking) {
+        requestAnimationFrame(() => {
+          nav.classList.toggle('scrolled', window.scrollY > 24);
+          ticking = false;
+        });
+        ticking = true;
+      }
+    });
+
+    /* ── Mobile menu ────────────────────────────────── */
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    function setMenu(open) {
+      mobileMenu.classList.toggle('open', open);
+      hamburger.classList.toggle('open', open);
+      hamburger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      mobileMenu.setAttribute('aria-hidden', open ? 'false' : 'true');
+      document.body.style.overflow = open ? 'hidden' : '';
+    }
+    hamburger.addEventListener('click', () => setMenu(!mobileMenu.classList.contains('open')));
+    mobileMenu.querySelectorAll('[data-close]').forEach(a => a.addEventListener('click', () => setMenu(false)));
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && mobileMenu.classList.contains('open')) setMenu(false);
+    });
+
+    /* ── Gallery (carousel) ─────────────────────────── */
+    (function gallery() {
+      const track = document.getElementById('galleryTrack');
+      const slides = Array.from(track.querySelectorAll('.gallery-slide'));
+      const progress = document.getElementById('galProgress');
+      const current = document.getElementById('galCurrent');
+      const total = document.getElementById('galTotal');
+      const INTERVAL = 5500;
+      let idx = 0, autoTimer = null;
+
+      total.textContent = String(slides.length).padStart(2, '0');
+
+      function go(n) {
+        slides[idx].classList.remove('active');
+        idx = (n + slides.length) % slides.length;
+        slides[idx].classList.add('active');
+        track.style.transform = `translateX(-${idx * 100}%)`;
+        current.textContent = String(idx + 1).padStart(2, '0');
+        resetProgress();
+      }
+
+      function resetProgress() {
+        clearTimeout(autoTimer);
+        if (!motionOK) return;
+        progress.style.transition = 'none';
+        progress.style.width = '0%';
+        requestAnimationFrame(() => {
+          progress.style.transition = `width ${INTERVAL}ms linear`;
+          progress.style.width = '100%';
+        });
+        autoTimer = setTimeout(() => go(idx + 1), INTERVAL);
+      }
+
+      document.getElementById('prevBtn').addEventListener('click', () => go(idx - 1));
+      document.getElementById('nextBtn').addEventListener('click', () => go(idx + 1));
+
+      // Touch swipe
+      let startX = 0;
+      track.addEventListener('touchstart', e => { startX = e.touches[0].clientX; }, { passive: true });
+      track.addEventListener('touchend', e => {
+        const dx = e.changedTouches[0].clientX - startX;
+        if (Math.abs(dx) > 50) go(dx < 0 ? idx + 1 : idx - 1);
+      });
+
+      // Pause on hover
+      const wrap = document.querySelector('.gallery-wrap');
+      wrap.addEventListener('mouseenter', () => clearTimeout(autoTimer));
+      wrap.addEventListener('mouseleave', () => resetProgress());
+
+      // Keyboard nav
+      wrap.tabIndex = 0;
+      wrap.addEventListener('keydown', e => {
+        if (e.key === 'ArrowLeft') go(idx - 1);
+        if (e.key === 'ArrowRight') go(idx + 1);
+      });
+
+      resetProgress();
+    })();
+
+    /* ── Scroll reveal ──────────────────────────────── */
+    const revealObs = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const el = entry.target;
+        const siblings = el.parentElement.children;
+        const i = Array.from(siblings).indexOf(el);
+        setTimeout(() => el.classList.add('visible'), i * 80);
+        revealObs.unobserve(el);
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
+
+    document.querySelectorAll('.tl-item, .skill-card, .real-card, .projet-item')
+      .forEach(el => revealObs.observe(el));
+
+    /* ── Smooth scroll for in-page anchors ──────────── */
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        const id = a.getAttribute('href');
+        if (id.length <= 1) return;
+        const target = document.querySelector(id);
+        if (!target) return;
+        e.preventDefault();
+        const top = target.getBoundingClientRect().top + window.scrollY - 60;
+        window.scrollTo({ top, behavior: motionOK ? 'smooth' : 'auto' });
+      });
+    });
+
+    /* ── Contact form ───────────────────────────────── */
+    (function form() {
+      const f = document.getElementById('contactForm');
+      const status = document.getElementById('formStatus');
+      if (!f) return;
+
+      f.addEventListener('submit', async e => {
+        e.preventDefault();
+        const action = f.getAttribute('action') || '';
+        // If Formspree endpoint not configured, fall back to mailto.
+        if (action.includes('YOUR_FORM_ID')) {
+          const subject = encodeURIComponent(f.subject.value || 'Contact via portfolio');
+          const body = encodeURIComponent(
+            `${f.message.value}\n\n— ${f.name.value} (${f.email.value})`
+          );
+          window.location.href = `mailto:romualdazantchessou@yahoo.com?subject=${subject}&body=${body}`;
+          status.textContent = 'Votre client mail s\'est ouvert avec le message pré-rempli.';
+          status.classList.remove('error');
+          status.classList.add('show');
+          return;
+        }
+
+        status.textContent = 'Envoi en cours...';
+        status.classList.remove('error');
+        status.classList.add('show');
+
+        try {
+          const res = await fetch(action, {
+            method: 'POST',
+            body: new FormData(f),
+            headers: { Accept: 'application/json' }
+          });
+          if (res.ok) {
+            status.textContent = 'Merci, votre message est bien parti. Je reviens vers vous très vite.';
+            f.reset();
+          } else {
+            const data = await res.json().catch(() => ({}));
+            throw new Error(data.error || 'Échec de l\'envoi');
+          }
+        } catch (err) {
+          status.textContent = 'Impossible d\'envoyer le message. Merci d\'utiliser l\'e-mail direct à côté.';
+          status.classList.add('error');
+        }
+      });
+    })();
+
+    /* ── Canvas animations (gated by reduced motion) ── */
+    if (!motionOK) return;
+
+    /* ── Hero canvas — particle network ─────────────── */
+    (function heroCanvas() {
+      const canvas = document.getElementById('hero-canvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      const HERO = document.getElementById('hero');
+      const ACC = [166, 116, 80];
+      let W, H, mouse = { x: -999, y: -999 }, nodes = [];
+      let raf = null;
+
+      function resize() {
+        W = canvas.width = HERO.offsetWidth;
+        H = canvas.height = HERO.offsetHeight;
+      }
+      resize();
+      window.addEventListener('resize', () => { resize(); initNodes(); });
+
+      HERO.addEventListener('mousemove', e => {
+        const r = canvas.getBoundingClientRect();
+        mouse.x = e.clientX - r.left;
+        mouse.y = e.clientY - r.top;
+      });
+      HERO.addEventListener('mouseleave', () => { mouse.x = -999; mouse.y = -999; });
+
+      function initNodes() {
+        const count = window.innerWidth < 700 ? 28 : 55;
+        nodes = Array.from({ length: count }, () => ({
+          x: Math.random() * W,
+          y: Math.random() * H,
+          vx: (Math.random() - 0.5) * 0.32,
+          vy: (Math.random() - 0.5) * 0.32,
+          r: Math.random() * 1.6 + 0.7,
+        }));
+      }
+      initNodes();
+
+      function frame() {
+        ctx.clearRect(0, 0, W, H);
+        nodes.forEach(n => {
+          const dx = n.x - mouse.x, dy = n.y - mouse.y;
+          const d = Math.sqrt(dx * dx + dy * dy);
+          if (d < 130 && d > 0) { n.vx += (dx / d) * 0.18; n.vy += (dy / d) * 0.18; }
+          n.vx *= 0.975; n.vy *= 0.975;
+          const spd = Math.sqrt(n.vx * n.vx + n.vy * n.vy);
+          if (spd > 1.3) { n.vx = n.vx / spd * 1.3; n.vy = n.vy / spd * 1.3; }
+          n.x += n.vx; n.y += n.vy;
+          if (n.x < 0) n.x = W; if (n.x > W) n.x = 0;
+          if (n.y < 0) n.y = H; if (n.y > H) n.y = 0;
+        });
+        for (let i = 0; i < nodes.length; i++) {
+          for (let j = i + 1; j < nodes.length; j++) {
+            const a = nodes[i], b = nodes[j];
+            const dx = a.x - b.x, dy = a.y - b.y, d = Math.sqrt(dx * dx + dy * dy);
+            if (d < 140) {
+              ctx.beginPath();
+              ctx.moveTo(a.x, a.y);
+              ctx.lineTo(b.x, b.y);
+              ctx.strokeStyle = `rgba(${ACC[0]},${ACC[1]},${ACC[2]},${(1 - d / 140) * 0.22})`;
+              ctx.lineWidth = 0.7;
+              ctx.stroke();
+            }
+          }
+          const n = nodes[i];
+          const dx = n.x - mouse.x, dy = n.y - mouse.y, d = Math.sqrt(dx * dx + dy * dy);
+          if (d < 200) {
+            ctx.beginPath();
+            ctx.moveTo(n.x, n.y);
+            ctx.lineTo(mouse.x, mouse.y);
+            ctx.strokeStyle = `rgba(${ACC[0]},${ACC[1]},${ACC[2]},${(1 - d / 200) * 0.55})`;
+            ctx.lineWidth = 0.7;
+            ctx.stroke();
+          }
+        }
+        nodes.forEach(n => {
+          ctx.beginPath();
+          ctx.arc(n.x, n.y, n.r, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(${ACC[0]},${ACC[1]},${ACC[2]},0.5)`;
+          ctx.fill();
+        });
+        raf = requestAnimationFrame(frame);
+      }
+      frame();
+
+      // Pause when offscreen to save CPU/battery
+      const heroObs = new IntersectionObserver(([entry]) => {
+        if (entry.isIntersecting) { if (!raf) frame(); }
+        else { if (raf) { cancelAnimationFrame(raf); raf = null; } }
+      }, { threshold: 0 });
+      heroObs.observe(HERO);
+    })();
+
+    /* ── Drifting line canvases (parcours, projets) ── */
+    function driftLines(canvasId, parentId) {
+      const canvas = document.getElementById(canvasId);
+      const parent = document.getElementById(parentId);
+      if (!canvas || !parent) return;
+      const ctx = canvas.getContext('2d');
+      let W, H, t = 0, raf = null;
+      const segs = Array.from({ length: 8 }, () => ({
+        x1: Math.random(), y1: Math.random(),
+        x2: Math.random(), y2: Math.random(),
+        speed: 0.0008 + Math.random() * 0.001,
+        phase: Math.random() * Math.PI * 2,
+      }));
+      function resize() {
+        W = canvas.width = canvas.offsetWidth;
+        H = canvas.height = canvas.offsetHeight;
+      }
+      resize();
+      window.addEventListener('resize', resize);
+
+      function draw() {
+        ctx.clearRect(0, 0, W, H);
+        segs.forEach(s => {
+          const drift = Math.sin(t * s.speed + s.phase) * 0.08;
+          ctx.beginPath();
+          ctx.moveTo((s.x1 + drift) * W, s.y1 * H);
+          ctx.lineTo((s.x2 - drift) * W, s.y2 * H);
+          ctx.strokeStyle = 'rgba(166, 116, 80, 0.10)';
+          ctx.lineWidth = 1;
+          ctx.stroke();
+        });
+        t++;
+        raf = requestAnimationFrame(draw);
+      }
+      draw();
+
+      const obs = new IntersectionObserver(([e]) => {
+        if (e.isIntersecting) { if (!raf) draw(); }
+        else { if (raf) { cancelAnimationFrame(raf); raf = null; } }
+      });
+      obs.observe(parent);
+    }
+    driftLines('parcours-canvas', 'parcours');
+    driftLines('projets-canvas', 'projets');
+
+    /* ── Compétences grid canvas ────────────────────── */
+    (function gridCanvas() {
+      const canvas = document.getElementById('competences-canvas');
+      const parent = document.getElementById('competences');
+      if (!canvas || !parent) return;
+      const ctx = canvas.getContext('2d');
+      let W, H, offset = 0, raf = null;
+      function resize() {
+        W = canvas.width = canvas.offsetWidth;
+        H = canvas.height = canvas.offsetHeight;
+      }
+      resize();
+      window.addEventListener('resize', resize);
+      function draw() {
+        ctx.clearRect(0, 0, W, H);
+        const SP = 60;
+        ctx.strokeStyle = 'rgba(166, 116, 80, 0.06)';
+        ctx.lineWidth = 1;
+        for (let x = offset % SP; x < W; x += SP) {
+          ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, H); ctx.stroke();
+        }
+        for (let y = offset % SP; y < H; y += SP) {
+          ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W, y); ctx.stroke();
+        }
+        offset += 0.25;
+        raf = requestAnimationFrame(draw);
+      }
+      draw();
+      const obs = new IntersectionObserver(([e]) => {
+        if (e.isIntersecting) { if (!raf) draw(); }
+        else { if (raf) { cancelAnimationFrame(raf); raf = null; } }
+      });
+      obs.observe(parent);
+    })();
+
+    /* ── Contact canvas — concentric rings ──────────── */
+    (function contactCanvas() {
+      const canvas = document.getElementById('contact-canvas');
+      const parent = document.getElementById('contact');
+      if (!canvas || !parent) return;
+      const ctx = canvas.getContext('2d');
+      let W, H, t = 0, raf = null;
+      function resize() {
+        W = canvas.width = canvas.offsetWidth;
+        H = canvas.height = canvas.offsetHeight;
+      }
+      resize();
+      window.addEventListener('resize', resize);
+      function draw() {
+        ctx.clearRect(0, 0, W, H);
+        const cx = W * 0.85, cy = H / 2, maxR = Math.max(W, H) * 0.9;
+        for (let i = 0; i < 8; i++) {
+          const phase = (t * 0.4 + i * 45) % 360;
+          const radius = (phase / 360) * maxR;
+          const alpha = (1 - phase / 360) * 0.18;
+          ctx.beginPath();
+          ctx.arc(cx, cy, radius, 0, Math.PI * 2);
+          ctx.strokeStyle = `rgba(200, 152, 120, ${alpha})`;
+          ctx.lineWidth = 1;
+          ctx.stroke();
+        }
+        t++;
+        raf = requestAnimationFrame(draw);
+      }
+      draw();
+      const obs = new IntersectionObserver(([e]) => {
+        if (e.isIntersecting) { if (!raf) draw(); }
+        else { if (raf) { cancelAnimationFrame(raf); raf = null; } }
+      });
+      obs.observe(parent);
+    })();
+
+  })();
+  </script>
+
+</body>
+</html>
